@@ -49,6 +49,15 @@ shared balance.
 These are descriptions of the current implementation, not recommendations for
 production student-account software.
 
+## Node.js application
+
+The migrated application is in [`src/accounting`](../src/accounting/). It keeps
+the COBOL menu and account rules, uses integer cents for balance calculations,
+and limits balances to the COBOL field's maximum of `999999.99`. Run it from
+that directory with `npm start`; run its tests with `npm test`. It uses Node.js
+built-in modules and requires Node.js 18 or later. The VS Code launch
+configuration is in `.vscode/launch.json`.
+
 ## Application data flow
 
 ```mermaid
